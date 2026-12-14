@@ -5,9 +5,17 @@
     <link>https://pubsonline.informs.org/toc/mksc/0/0</link>
     <description>Latest Articles in Advance from Marketing Science (MS)</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 02:54:52 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 23:51:33 +0000</lastBuildDate>
     <generator>MarketingJournalRSS Bot (https://github.com/qinhuanyu/marketing-journal-rss)</generator>
     <atom:link href="https://qinhuanyu.github.io/marketing-journal-rss/ms.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Practice Paper: AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads</title>
+      <link>https://doi.org/10.1287/mksc.2025.0547</link>
+      <guid isPermaLink="false">10.1287/mksc.2025.0547</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Yannick Exner, Jochen Hartmann, Ziqian Ding, Shunyuan Zhang, Oded Netzer</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yannick Exner, Jochen Hartmann, Ziqian Ding, Shunyuan Zhang, Oded Netzer&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0547&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0547&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-12-14&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;As Taboola prepared to launch its GenAI Ad Maker, a tool that lets advertisers create ad images within the platform, it faced a consequential question about whether artificial intelligence (AI)-generated ad images would perform well with real consumers and under what conditions. Working with Taboola, we construct a quasi-experimental comparison of 4,633 “sibling ads,” meaning ads with AI-generated or human-made images launched by the same advertisers, in identical campaign settings, at the same time. These ads span more than 369 million impressions and 2.5 million clicks. We do not find a detectable average click-through-rate disadvantage for AI-generated images relative to human-made images. However, this average masks an important boundary condition: Ads with AI-generated images outperform human-made ads when the AI images do not “look like AI.” We identify key visual features influencing consumers’ perceptions of whether an ad looks AI generated. Although AI generates sharper, clearer, and less blurry images with larger faces, consumers associate these features with human-made ads. On the other hand, in line with consumers’ expectations, aesthetics, lower warmth, and intense color saturation in ads signal AI generation. These findings support Taboola’s roll-out communication, advertiser guidance, and continued refinement of the GenAI Ad Maker. History: Puneet Manchanda served as the senior editor for this article. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mksc.2025.0547 .&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0547&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
     <item>
       <title>The Effects of Search Interface on Consumer Preferences: Evidence from a Randomized Experiment</title>
       <link>https://doi.org/10.1287/mksc.2025.0261</link>
@@ -55,6 +63,78 @@
       <pubDate>Mon, 02 Nov 2026 00:00:00 +0000</pubDate>
       <dc:creator>Rubén Gonzálvez, Xiaolin Li, Sarit Weisburd, Xinrong Zhu</dc:creator>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Rubén Gonzálvez, Xiaolin Li, Sarit Weisburd, Xinrong Zhu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0541&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0541&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-02&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Using data from the mineral water category on a price comparison platform that delivers real-time prompts of cheaper alternatives through “swap and save” buttons, this study examines whether and how these prompts influence persistent product choices in online grocery shopping.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0541&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>On the Value of Coalition Loyalty Programs</title>
+      <link>https://doi.org/10.1287/mksc.2024.1138</link>
+      <guid isPermaLink="false">10.1287/mksc.2024.1138</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Yan Liu, Jingmai Wang, Yulan Wang, Dan Zhang</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yan Liu, Jingmai Wang, Yulan Wang, Dan Zhang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1138&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.1138&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper examines how coalition loyalty programs enhance firms’ ability to price discriminate and shows why the optimal program size depends on market composition.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1138&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Choice Models and Permutation Invariance: Deep Demand Estimation in Differentiated Products Markets</title>
+      <link>https://doi.org/10.1287/mksc.2024.0724</link>
+      <guid isPermaLink="false">10.1287/mksc.2024.0724</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Amandeep Singh, Ye Liu, Hema Yoganarasimhan</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Amandeep Singh, Ye Liu, Hema Yoganarasimhan&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0724&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0724&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper proposes a fundamental characterization of choice functions for flexible, data-driven demand estimation in differentiated products markets, accommodating endogenous product features and enabling valid inference on economic objects such as price elasticities&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0724&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Visual Plant Imagery and Property Valuation: A Descriptive Analysis</title>
+      <link>https://doi.org/10.1287/mksc.2025.0145</link>
+      <guid isPermaLink="false">10.1287/mksc.2025.0145</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Yuqian Chang, Nathan Fong, Ning Ye, Maureen (Mimi) Morrin</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yuqian Chang, Nathan Fong, Ning Ye, Maureen (Mimi) Morrin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0145&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0145&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Online home profiles with more plant imagery are associated with higher property valuations, even after accounting for extensive property, neighborhood, listing, and market factors.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0145&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Frontiers: Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation</title>
+      <link>https://doi.org/10.1287/mksc.2024.1176</link>
+      <guid isPermaLink="false">10.1287/mksc.2024.1176</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Lan E. Luo, Olivier Toubia</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Lan E. Luo, Olivier Toubia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1176&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.1176&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Using AI-generated headshots that vary only in femininity, a field experiment finds that consumers discriminate against femininity independently of gender identity.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1176&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>An Empirical Investigation of a Digital Platform’s Release Strategy for Serialized Content</title>
+      <link>https://doi.org/10.1287/mksc.2023.0308</link>
+      <guid isPermaLink="false">10.1287/mksc.2023.0308</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Clarice Zhao, Nitin Mehta, Mengze Shi</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Clarice Zhao, Nitin Mehta, Mengze Shi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0308&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2023.0308&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper examines how digital platforms can maximize serialized-content revenue by balancing binge consumption and product exploration through hybrid release strategies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0308&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>When Food Gets Political: How Does News Drive Green Food Offerings?</title>
+      <link>https://doi.org/10.1287/mksc.2025.0134</link>
+      <guid isPermaLink="false">10.1287/mksc.2025.0134</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Boya Xu, Tong Guo, Daniel Yi Xu</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Boya Xu, Tong Guo, Daniel Yi Xu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0134&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0134&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper provides causal evidence that local social media news significantly promotes small businesses’ adoption of sustainable food innovations, with stronger effects in liberal-leaning regions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0134&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>My Fair AI: Accuracy Parity and Strategic Identity Disclosure in AI Content Recommendation</title>
+      <link>https://doi.org/10.1287/mksc.2024.0900</link>
+      <guid isPermaLink="false">10.1287/mksc.2024.0900</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Evelyn O. Smith, Jeffrey D. Shulman, Antino Kim</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Evelyn O. Smith, Jeffrey D. Shulman, Antino Kim&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0900&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0900&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;How consumers’ strategic identity disclosure decisions under AI accuracy parity policy interact with firm’s AI recommendation and AI learning investment decisions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0900&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>A Representative Sampling Method for Peer Encouragement Designs in Network Experiments</title>
+      <link>https://doi.org/10.1287/mksc.2022.0409</link>
+      <guid isPermaLink="false">10.1287/mksc.2022.0409</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Yanyan Li, Sha Yang, Qing Liu</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yanyan Li, Sha Yang, Qing Liu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0409&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2022.0409&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper proposes a representative ego network sampling method that controls sample contamination while preserving population representativeness for peer encouragement experiments.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0409&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Does Premium Version Adoption in mHealth Improve User Engagement and Health-Related Outcomes?</title>
+      <link>https://doi.org/10.1287/mksc.2022.0437</link>
+      <guid isPermaLink="false">10.1287/mksc.2022.0437</guid>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Yikun Jiang, Kosuke Uetake, Nathan Yang</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yikun Jiang, Kosuke Uetake, Nathan Yang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0437&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2022.0437&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 6&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-11-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Premium adoption in mHealth.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0437&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Frontiers: Reducing Disparity Between LLMs and Humans: Optimal LLM Sample Calibration</title>
@@ -113,14 +193,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Doug J. Chung, Dongkyu Chang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1051&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.1051&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-10-19&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This study examines how aspirational-goal communications influence sales agents’ performance and information-seeking behavior. In a field experiment across 100 stores in Sweden, agents in the treatment group received daily personalized text messages with aspirational sales goals tailored to their prior performance. Results show that these communications increase sales performance, particularly among low-performing agents, primarily through higher unit sales. At the same time, they reduce agents’ willingness to monitor within-day sales progress—reflecting the ostrich effect—which can adversely affect performance. Information acquisition, in the form of sales-progress monitoring, typically aids effort provision, but aspirational-goal communications suppress such behavior, complicating performance management. These findings highlight the dual effects of aspirational-goal communications: while they enhance motivation, they may also prompt information avoidance. The study contributes to research on goal setting and sales management by clarifying the trade-offs in designing effective motivational and communication strategies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1051&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads</title>
-      <link>https://doi.org/10.1287/mksc.2025.0547</link>
-      <guid isPermaLink="false">10.1287/mksc.2025.0547</guid>
-      <pubDate>Mon, 19 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Yannick Exner, Jochen Hartmann, Ziqian Ding, Shunyuan Zhang, Oded Netzer</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yannick Exner, Jochen Hartmann, Ziqian Ding, Shunyuan Zhang, Oded Netzer&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0547&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0547&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-10-19&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;As Taboola prepared to launch its GenAI Ad Maker, a tool that lets advertisers create ad images within the platform, it faced a consequential question about whether AI-generated ad images would perform well with real consumers, and under what conditions. Working with Taboola, we construct a quasi-experimental comparison of 4,633 ‘sibling ads,’ meaning AI-generated and human-made images launched by the same advertisers, in identical campaign settings, at the same time. These ads span more than 369 million impressions and 2.5 million clicks. We do not find a detectable average click-through-rate disadvantage for AI-generated images relative to their human-made siblings. However, this average masks an important boundary condition: ads with AI-generated images outperform human-made ads when the AI images do not ‘look like AI.’ We identify key visual features influencing consumers’ perceptions of whether an ad looks AI-generated. While AI generates sharper, clearer, and less blurry images with larger faces, consumers associate these features with human-made ads. On the other hand, in line with consumers’ expectations, aesthetics, lower warmth, and intense color saturation in ads signal AI generation. These findings support Taboola’s roll-out communication, advertiser guidance, and continued refinement of the GenAI Ad Maker.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0547&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Music Marketing with Generative AI</title>
       <link>https://doi.org/10.1287/mksc.2025.0150</link>
       <guid isPermaLink="false">10.1287/mksc.2025.0150</guid>
@@ -153,14 +225,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Ziwei Cong, Jia Liu, Puneet Manchanda&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1281&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.1281&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-10-07&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Using data from a knowledge-sharing platform that sells recorded versions of paid livestreams, this paper finds that demand is surprisingly more price sensitive before the event than after, which is explained partly by consumer self-selection and the lower quality uncertainty once the livestream ends.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1281&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Visual Plant Imagery and Property Valuation: A Descriptive Analysis</title>
-      <link>https://doi.org/10.1287/mksc.2025.0145</link>
-      <guid isPermaLink="false">10.1287/mksc.2025.0145</guid>
-      <pubDate>Mon, 05 Oct 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Yuqian Chang, Nathan Fong, Ning Ye, Maureen (Mimi) Morrin</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yuqian Chang, Nathan Fong, Ning Ye, Maureen (Mimi) Morrin&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0145&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0145&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-10-05&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Online home profiles with more plant imagery are associated with higher property valuations, even after accounting for extensive property, neighborhood, listing, and market factors.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0145&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Brand-Neutral Content Marketing and Endogenous Search Prominence</title>
       <link>https://doi.org/10.1287/mksc.2023.0558</link>
       <guid isPermaLink="false">10.1287/mksc.2023.0558</guid>
@@ -191,14 +255,6 @@
       <pubDate>Fri, 18 Sep 2026 00:00:00 +0000</pubDate>
       <dc:creator>Mohsen Foroughifar, Nitin Mehta</dc:creator>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Mohsen Foroughifar, Nitin Mehta&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0964&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0964&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-09-18&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper examines the challenges of deploying an AI pricing tool developed by Airbnb and explores possible solutions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0964&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Frontiers: Discrimination Against Femininity in Headshots: A Field Experiment with AI-Enabled Controllable Stimuli Generation</title>
-      <link>https://doi.org/10.1287/mksc.2024.1176</link>
-      <guid isPermaLink="false">10.1287/mksc.2024.1176</guid>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Lan E. Luo, Olivier Toubia</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Lan E. Luo, Olivier Toubia&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1176&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.1176&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-09-10&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Using AI-generated headshots that vary only in femininity, a field experiment finds that consumers discriminate against femininity independently of gender identity.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1176&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Does Access to Human Coaches Lead to More Weight Loss Than With AI Coaches Alone?</title>
@@ -273,54 +329,6 @@
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chaewon Seol, Federico Rossi, Sara Valentini, Elisa Montaguti&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0885&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0885&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 5&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-09-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper investigates how consumer impatience affects competition and how delivery technology may reshape market structure in online retail markets.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0885&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>An Empirical Investigation of a Digital Platform’s Release Strategy for Serialized Content</title>
-      <link>https://doi.org/10.1287/mksc.2023.0308</link>
-      <guid isPermaLink="false">10.1287/mksc.2023.0308</guid>
-      <pubDate>Wed, 19 Aug 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Clarice Zhao, Nitin Mehta, Mengze Shi</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Clarice Zhao, Nitin Mehta, Mengze Shi&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0308&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2023.0308&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-08-19&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper examines how digital platforms can maximize serialized-content revenue by balancing binge consumption and product exploration through hybrid release strategies.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0308&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>When Food Gets Political: How Does News Drive Green Food Offerings?</title>
-      <link>https://doi.org/10.1287/mksc.2025.0134</link>
-      <guid isPermaLink="false">10.1287/mksc.2025.0134</guid>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Boya Xu, Tong Guo, Daniel Yi Xu</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Boya Xu, Tong Guo, Daniel Yi Xu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0134&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2025.0134&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-08-14&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper provides causal evidence that local social media news significantly promotes small businesses’ adoption of sustainable food innovations, with stronger effects in liberal-leaning regions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2025.0134&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>My Fair AI: Accuracy Parity and Strategic Identity Disclosure in AI Content Recommendation</title>
-      <link>https://doi.org/10.1287/mksc.2024.0900</link>
-      <guid isPermaLink="false">10.1287/mksc.2024.0900</guid>
-      <pubDate>Fri, 14 Aug 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Evelyn O. Smith, Jeffrey D. Shulman, Antino Kim</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Evelyn O. Smith, Jeffrey D. Shulman, Antino Kim&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0900&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0900&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-08-14&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;How consumers’ strategic identity disclosure decisions under AI accuracy parity policy interact with firm’s AI recommendation and AI learning investment decisions.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0900&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Does Premium Version Adoption in mHealth Improve User Engagement and Health-Related Outcomes?</title>
-      <link>https://doi.org/10.1287/mksc.2022.0437</link>
-      <guid isPermaLink="false">10.1287/mksc.2022.0437</guid>
-      <pubDate>Thu, 06 Aug 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Yikun Jiang, Kosuke Uetake, Nathan Yang</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yikun Jiang, Kosuke Uetake, Nathan Yang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0437&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2022.0437&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-08-06&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;Premium adoption in mHealth.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0437&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Choice Models and Permutation Invariance: Deep Demand Estimation in Differentiated Products Markets</title>
-      <link>https://doi.org/10.1287/mksc.2024.0724</link>
-      <guid isPermaLink="false">10.1287/mksc.2024.0724</guid>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Amandeep Singh, Ye Liu, Hema Yoganarasimhan</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Amandeep Singh, Ye Liu, Hema Yoganarasimhan&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0724&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0724&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-28&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper proposes a fundamental characterization of choice functions for flexible, data-driven demand estimation in differentiated products markets, accommodating endogenous product features and enabling valid inference on economic objects such as price elasticities&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0724&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>A Representative Sampling Method for Peer Encouragement Designs in Network Experiments</title>
-      <link>https://doi.org/10.1287/mksc.2022.0409</link>
-      <guid isPermaLink="false">10.1287/mksc.2022.0409</guid>
-      <pubDate>Tue, 28 Jul 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Yanyan Li, Sha Yang, Qing Liu</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yanyan Li, Sha Yang, Qing Liu&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0409&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2022.0409&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-28&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper proposes a representative ego network sampling method that controls sample contamination while preserving population representativeness for peer encouragement experiments.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2022.0409&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>The Design of Centralized Matching Systems on Two-Sided Platforms: Evidence from the Ride-Hailing Market</title>
       <link>https://doi.org/10.1287/mksc.2023.0561</link>
       <guid isPermaLink="false">10.1287/mksc.2023.0561</guid>
@@ -391,14 +399,6 @@
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
       <dc:creator>Simha Mummalaneni, Hema Yoganarasimhan, Varad Pathak</dc:creator>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Simha Mummalaneni, Hema Yoganarasimhan, Varad Pathak&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0178&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2023.0178&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;We examine how receiving engagement affects users’ subsequent behavior on social media platform, using a large-scale field experiment from Twitter.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0178&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>On the Value of Coalition Loyalty Programs</title>
-      <link>https://doi.org/10.1287/mksc.2024.1138</link>
-      <guid isPermaLink="false">10.1287/mksc.2024.1138</guid>
-      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Yan Liu, Jingmai Wang, Yulan Wang, Dan Zhang</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Yan Liu, Jingmai Wang, Yulan Wang, Dan Zhang&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1138&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.1138&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Articles in Advance / Online First&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-06-17&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper examines how coalition loyalty programs enhance firms’ ability to price discriminate and shows why the optimal program size depends on market composition.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.1138&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Is Competition Only One Click Away? The Digital Markets Act’s Impact on Google Maps</title>
