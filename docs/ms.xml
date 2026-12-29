@@ -5,7 +5,7 @@
     <link>https://pubsonline.informs.org/toc/mksc/0/0</link>
     <description>Latest Articles in Advance from Marketing Science (MS)</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 14:13:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 22:56:48 +0000</lastBuildDate>
     <generator>MarketingJournalRSS Bot (https://github.com/qinhuanyu/marketing-journal-rss)</generator>
     <atom:link href="https://qinhuanyu.github.io/marketing-journal-rss/ms.xml" rel="self" type="application/rss+xml"/>
     <item>
@@ -353,20 +353,20 @@
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Chiara Farronato, Georgios Zervas&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0088&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2023.0088&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper examines whether consumer reviews predict restaurant health violations and how online signals influence hygiene compliance and consumer demand.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0088&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
-      <title>Consumer-Driven Class Pricing</title>
-      <link>https://doi.org/10.1287/mksc.2023.0133</link>
-      <guid isPermaLink="false">10.1287/mksc.2023.0133</guid>
-      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-      <dc:creator>Zuhui Xiao</dc:creator>
-      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zuhui Xiao&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0133&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2023.0133&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper proposes a consumer loss aversion-based rationale for class pricing, which is the practice of assigning only a few price points to many differentiated products.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0133&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>Algorithmic Targeting and the Precision-Recall Tradeoff</title>
       <link>https://doi.org/10.1287/mksc.2024.0930</link>
       <guid isPermaLink="false">10.1287/mksc.2024.0930</guid>
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
       <dc:creator>Ganesh Iyer, Yunfei (Jesse) Yao, Zemin (Zachary) Zhong</dc:creator>
       <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Ganesh Iyer, Yunfei (Jesse) Yao, Zemin (Zachary) Zhong&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0930&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2024.0930&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;We examine the implications of competitive algorithmic targeting when outcomes of targeting algorithms are the individual consumer-level predicted probabilities of conversion. In these situations, firms implicitly face the well-known precision-recall tradeoff while choosing their targeting strategies. They can choose to target a smaller set of consumers with a high probability of conversion (precision) but miss out on many consumers who might still be interested in their product. Conversely, firms can target a larger set of consumers (recall), but this results in a greater probability that their targeting is wasted on uninterested consumers. We analyze this precision-recall tradeoff under competition between firms that strategically choose their algorithmic targeting policies. We show that competing firms favor a targeting policy that has higher precision but lower recall compared with a monopoly. Firms target fewer consumers when their algorithms are more correlated. They also have the incentive to strategically decrease the precision of their targeting policies in order to reduce competition. If firms endogenously choose their algorithmic correlation, then there is an equilibrium incentive to decrease the correlation. History: Anthony Dukes served as the senior editor for this article. Supplemental Material: The online appendix is available at https://doi.org/10.1287/mksc.2024.0930 .&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2024.0930&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Consumer-Driven Class Pricing</title>
+      <link>https://doi.org/10.1287/mksc.2023.0133</link>
+      <guid isPermaLink="false">10.1287/mksc.2023.0133</guid>
+      <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
+      <dc:creator>Zuhui Xiao</dc:creator>
+      <description>&lt;p&gt;&lt;strong&gt;Authors:&lt;/strong&gt; Zuhui Xiao&lt;/p&gt;&lt;p&gt;&lt;strong&gt;DOI:&lt;/strong&gt; &lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0133&quot; target=&quot;_blank&quot;&gt;10.1287/mksc.2023.0133&lt;/a&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Status:&lt;/strong&gt; Volume 45, Issue 4&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Online Publication Date:&lt;/strong&gt; 2026-07-01&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Abstract:&lt;/strong&gt;&lt;br/&gt;This paper proposes a consumer loss aversion-based rationale for class pricing, which is the practice of assigning only a few price points to many differentiated products.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://doi.org/10.1287/mksc.2023.0133&quot; target=&quot;_blank&quot;&gt;Read Full Article at Publisher &amp;rarr;&lt;/a&gt;&lt;/p&gt;</description>
     </item>
     <item>
       <title>Advertiser Learning in Direct Advertising Markets</title>
